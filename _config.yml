@@ -1,0 +1,13 @@
+# GitHub Pages 用 Jekyll 設定
+title: こねくと
+description: 1対1で定型通知を交わす iOS アプリ
+theme: jekyll-theme-cayman
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+# プリティ URL（.html を URL から省略）
+permalink: /:title/
